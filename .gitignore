@@ -1,0 +1,18 @@
+# 文档处理工具产生的临时工作目录（docx 编辑/解析中间产物）
+.dumate/
+.tmp/
+
+# Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# Node 依赖
+node_modules/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

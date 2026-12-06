@@ -1,0 +1,12 @@
+{
+  "name": "taobao-capture-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "油猴脚本与本地接收服务的可执行测试（jsdom 逻辑测试）",
+  "scripts": {
+    "test": "node userscript_logic.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

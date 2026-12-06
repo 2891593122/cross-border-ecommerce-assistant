@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "fetched_at": "2026-10-24T16:17:16",
+    "mode": "sample",
+    "source": "C:\\Users\\lenovo1\\Desktop\\ican百度搭子\\taobao_scraper\\.tmp_test\\sample_out\\sample_page.html",
+    "item_id": null,
+    "blocked": false
+  },
+  "product": {
+    "title": "2026春季新款法式碎花连衣裙 收腰显瘦气质长裙 通勤约会度假",
+    "sub_title": "法式温柔风碎花连衣裙，收腰高腰显瘦，遮肉气质优雅，适合通勤约会度假穿搭。",
+    "price": "129.00",
+    "images": [
+      "C:\\Users\\lenovo1\\Desktop\\ican百度搭子\\taobao_scraper\\.tmp_test\\sample_out\\sample_imgs\\img_0.png",
+      "C:\\Users\\lenovo1\\Desktop\\ican百度搭子\\taobao_scraper\\.tmp_test\\sample_out\\sample_imgs\\img_1.png",
+      "C:\\Users\\lenovo1\\Desktop\\ican百度搭子\\taobao_scraper\\.tmp_test\\sample_out\\sample_imgs\\img_2.png",
+      "C:\\Users\\lenovo1\\Desktop\\ican百度搭子\\taobao_scraper\\.tmp_test\\sample_out\\sample_imgs\\img_3.png"
+    ],
+    "sku": [
+      {
+        "name": "颜色",
+        "values": [
+          "碎花白",
+          "黑色",
+          "雾霾蓝"
+        ]
+      },
+      {
+        "name": "尺码",
+        "values": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "attrs": [
+      {
+        "name": "材质",
+        "value": "聚酯纤维"
+      },
+      {
+        "name": "风格",
+        "value": "法式"
+      },
+      {
+        "name": "领型",
+        "value": "方领"
+      },
+      {
+        "name": "袖长",
+        "value": "短袖"
+      },
+      {
+        "name": "流行元素",
+        "value": "碎花"
+      }
+    ],
+    "seller": "法式轻奢自制旗舰店",
+    "description": "法式温柔风碎花连衣裙，收腰高腰显瘦，遮肉气质优雅，适合通勤约会度假穿搭。"
+  },
+  "images_downloaded": [],
+  "warnings": []
+}
